@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+companion.log
+
+# Local config with API keys (use config.example.json as template)
+config.json
+
+# Large installers / binaries
+OllamaSetup.exe
+*.exe

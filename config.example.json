@@ -1,0 +1,15 @@
+{
+  "gemini_api_key": "YOUR_GEMINI_API_KEY_HERE",
+  "gemini_model": "gemini-3.5-flash-lite",
+  "voice": "en-US-AriaNeural",
+  "voice_rate": "+14%",
+  "wake_word_enabled": true,
+  "wake_words": [
+    "laptop",
+    "hey laptop",
+    "stupid laptop"
+  ],
+  "whisper_model": "tiny.en",
+  "silence_rms_threshold": 0.0045,
+  "confirm_before_typing": false
+}
