@@ -1,0 +1,9 @@
+av
+edge-tts
+faster-whisper
+google-genai
+numpy
+pyautogui
+pyttsx3
+requests
+sounddevice
